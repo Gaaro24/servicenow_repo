@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sn_pipeline_environment">
+    <sn_pipeline_environment action="INSERT_OR_UPDATE">
+        <instance_credential display_value="Github_connection">5217bfd583191310b92ec5b5eeaad39d</instance_credential>
+        <instance_id>Gaaro24</instance_id>
+        <instance_type>dev</instance_type>
+        <instance_url>https://github.com/Gaaro24/servicenow_repo.git</instance_url>
+        <is_controller>false</is_controller>
+        <name>githib</name>
+        <sys_class_name>sn_pipeline_environment</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 09:35:09</sys_created_on>
+        <sys_id>1b0549ed83515310b92ec5b5eeaad335</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>githib</sys_name>
+        <sys_package display_value="Reimbursement Claims" source="x_2368316_reimbu_0">37a2f46983dd1310b92ec5b5eeaad3c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Reimbursement Claims">37a2f46983dd1310b92ec5b5eeaad3c4</sys_scope>
+        <sys_update_name>sn_pipeline_environment_1b0549ed83515310b92ec5b5eeaad335</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 09:35:09</sys_updated_on>
+    </sn_pipeline_environment>
+</record_update>

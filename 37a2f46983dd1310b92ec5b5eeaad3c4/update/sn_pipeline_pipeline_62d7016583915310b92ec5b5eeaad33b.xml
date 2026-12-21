@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sn_pipeline_pipeline">
+    <sn_pipeline_pipeline action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <name>prod</name>
+        <pipeline_type display_value="Application Deployment">268f9c0fb73430100290b9708e11a9de</pipeline_type>
+        <source_environment display_value="githib">1b0549ed83515310b92ec5b5eeaad335</source_environment>
+        <sys_class_name>sn_pipeline_pipeline</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 09:47:13</sys_created_on>
+        <sys_id>62d7016583915310b92ec5b5eeaad33b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>prod</sys_name>
+        <sys_package display_value="Reimbursement Claims" source="x_2368316_reimbu_0">37a2f46983dd1310b92ec5b5eeaad3c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Reimbursement Claims">37a2f46983dd1310b92ec5b5eeaad3c4</sys_scope>
+        <sys_update_name>sn_pipeline_pipeline_62d7016583915310b92ec5b5eeaad33b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 09:47:13</sys_updated_on>
+    </sn_pipeline_pipeline>
+</record_update>
