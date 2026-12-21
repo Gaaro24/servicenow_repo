@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_registry_m2m_category">
+    <sys_ux_registry_m2m_category action="INSERT_OR_UPDATE">
+        <experience_category display_value="Workspace">afb4e3e173322010f0ca1e666bf6a726</experience_category>
+        <order/>
+        <page_registry display_value="Reimbursement Claims">d26fb4a1bc515310d93ff85c5817f29f</page_registry>
+        <sys_class_name>sys_ux_registry_m2m_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 09:09:54</sys_created_on>
+        <sys_id>166fb4a13a515310743163bba6021b89</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Reimbursement Claims" source="x_2368316_reimbu_0">37a2f46983dd1310b92ec5b5eeaad3c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Reimbursement Claims">37a2f46983dd1310b92ec5b5eeaad3c4</sys_scope>
+        <sys_update_name>sys_ux_registry_m2m_category_166fb4a13a515310743163bba6021b89</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 09:09:54</sys_updated_on>
+    </sys_ux_registry_m2m_category>
+</record_update>

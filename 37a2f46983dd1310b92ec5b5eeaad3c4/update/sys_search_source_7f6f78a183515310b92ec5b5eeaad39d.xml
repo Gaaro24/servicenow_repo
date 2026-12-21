@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_source">
+    <sys_search_source action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_2368316_reimbu_0_expense_request">active=true<item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="true"/>
+        </condition>
+        <group/>
+        <name>Reimbursement Claims - x_2368316_reimbu_0_expense_</name>
+        <roles/>
+        <source_table>x_2368316_reimbu_0_expense_request</source_table>
+        <sys_class_name>sys_search_source</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 09:09:58</sys_created_on>
+        <sys_id>7f6f78a183515310b92ec5b5eeaad39d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Reimbursement Claims - x_2368316_reimbu_0_expense_</sys_name>
+        <sys_package display_value="Reimbursement Claims" source="x_2368316_reimbu_0">37a2f46983dd1310b92ec5b5eeaad3c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Reimbursement Claims">37a2f46983dd1310b92ec5b5eeaad3c4</sys_scope>
+        <sys_update_name>sys_search_source_7f6f78a183515310b92ec5b5eeaad39d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 09:09:58</sys_updated_on>
+    </sys_search_source>
+</record_update>

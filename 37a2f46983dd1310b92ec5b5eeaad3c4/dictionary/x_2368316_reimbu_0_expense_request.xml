@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="3ce534ed83dd1310b92ec5b5eeaad39e" extends="task" label="Expense Request" max_length="40" name="x_2368316_reimbu_0_expense_request" text_index="true" type="collection">
+        <element label="Project Name" max_length="100" name="project_name" type="string"/>
+        <element label="Billable to customer" max_length="40" name="billable_to_customer" type="boolean"/>
+        <element choice="1" label="Expense Category" max_length="40" name="expense_category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Travel" sequence="0" value="travel"/>
+                <element inactive_on_update="false" label="Gifts" sequence="2" value="gifts"/>
+                <element inactive_on_update="false" label="Get - together" sequence="3" value="get_together"/>
+                <element inactive_on_update="false" label="Internet" sequence="1" value="internet"/>
+                <element inactive_on_update="false" label="Meals" sequence="4" value="meals"/>
+                <element inactive_on_update="false" label="Sports" sequence="5" value="sports"/>
+            </choice>
+        </element>
+        <element label="Bill date" max_length="255" name="bill_date" type="glide_date"/>
+        <element label="Amount" max_length="40" name="amount" type="currency"/>
+    </element>
+</database>
